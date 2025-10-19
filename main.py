@@ -8,6 +8,8 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 from sklearn.metrics import mean_absolute_percentage_error
 
+
+
 # 2. Завантаження даних
 train_data = pd.read_csv('mod_04_hw_train_data.csv')
 valid_data = pd.read_csv('mod_04_hw_valid_data.csv')
